@@ -1,0 +1,17 @@
+# Dependencias y código generado
+/node_modules/
+/artifacts/
+/cache/
+/types/
+/dist/
+/coverage/
+
+# Secretos y configuracion local
+.env
+.env.*
+.env.example
+
+# Sistema y editores
+.Ds_Store
+Thumbs.db
+*.log

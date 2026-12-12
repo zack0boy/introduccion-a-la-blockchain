@@ -1,0 +1,13 @@
+{
+    "compilerOptions":{
+        "lib":["ES2024"],
+        "module": "nodenext",
+        "target": "es2024",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "types": ["node","mocha"],
+        "noEmit": true
+},
+"include":["hardhat.config.ts","scripts/**/*.ts","test/**/*.ts"]
+}
