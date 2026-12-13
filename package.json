@@ -1,5 +1,5 @@
 {
-  "name": "notario-on-chain",
+  "name": "ficha-clinica-blockchain",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -12,8 +12,8 @@
     "test": "hardhat test",
     "test:mocha": "hardhat test mocha",
     "node:local": "hardhat node",
-    "deploy:local": "hardhat run scripts/deploy-notario.ts --network localhost",
-    "demo:local": "hardhat run scripts/demo-notario-client-localhost.ts --network localhost",
+    "deploy:local": "hardhat run scripts/deploy-ficha.ts --network localhost",
+    "demo:local": "hardhat run scripts/demo-ficha-localhost.ts --network localhost",
     "types": "tsc --noEmit"
   },
   "devDependencies": {
