@@ -86,11 +86,3 @@ scripts/demo-ficha-localhost.ts     demostración funcional
 hardhat.config.ts, tsconfig.json    configuración
 .env.example                        plantilla de variables (.env no se entrega)
 ```
-
-## Entrega
-
-El ZIP no debe incluir `node_modules`, `artifacts`, `cache`, `.git` ni `.env`, y sí `package-lock.json`:
-
-```bash
-zip -r entrega.zip . -x "node_modules/*" "artifacts/*" "cache/*" ".git/*" ".env"
-```
